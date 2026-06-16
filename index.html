@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour Amira, Mon Amour</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <style>
+        .font-love { font-family: 'Dancing Script', cursive; }
+        .font-sans-custom { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gradient-to-tr from-rose-100 via-pink-50 to-teal-50 min-h-screen font-sans-custom flex flex-col items-center justify-center p-4 selection:bg-rose-200">
+
+    <audio id="loveAudio" src="https://files.catbox.moe/gw2xdg.mp3" autoplay loop></audio>
+
+    <div class="fixed top-4 right-4 z-50">
+        <button id="musicBtn" onclick="toggleMusic()" class="bg-white/80 backdrop-blur-md border border-pink-200 text-rose-600 px-4 py-2 rounded-full shadow-md hover:bg-rose-50 transition-all duration-300 flex items-center space-x-2 text-sm font-medium">
+            <span id="musicIcon" class="animate-spin" style="animation-duration: 3s;">🎵</span>
+            <span id="musicText">Couper la musique</span>
+        </button>
+    </div>
+
+    <div class="max-w-xl w-full bg-white/80 backdrop-blur-md rounded-3xl shadow-xl border border-pink-100/50 p-6 md:p-10 relative overflow-hidden transition-all duration-300 hover:shadow-2xl my-4">
+        
+        <div class="absolute -top-10 -left-10 w-32 h-32 bg-pink-200/30 rounded-full blur-xl"></div>
+        <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-teal-200/20 rounded-full blur-xl"></div>
+
+        <div class="w-full flex justify-center mb-6 relative z-10">
+            <div class="relative p-1 bg-gradient-to-tr from-rose-400 to-pink-300 rounded-2xl shadow-md transform -rotate-1 hover:rotate-0 transition-transform duration-300">
+                <img src="https://files.catbox.moe/mu20ma.jpeg" alt="Amira" class="w-64 h-64 md:w-72 md:h-72 object-cover rounded-xl">
+            </div>
+        </div>
+
+        <header class="text-center mb-6 relative">
+            <h1 class="font-love text-5xl md:text-6xl text-rose-600 drop-shadow-sm animate-pulse">
+                Amira
+            </h1>
+            <div class="w-16 h-0.5 bg-gradient-to-r from-transparent via-rose-400 to-transparent mx-auto mt-3"></div>
+        </header>
+
+        <main class="text-center space-y-6 text-gray-700 text-base md:text-lg leading-relaxed relative z-10">
+            
+            <p class="text-xl md:text-2xl text-rose-700 font-semibold tracking-wide px-2">
+                𝓞𝓾𝓫𝓵𝓲𝓮  𝓳𝓪𝓶𝓪𝓲𝓼  𝓺𝓾𝓮  𝓽'𝓮𝓼  𝓶𝓸𝓷  𝓼𝓮𝓾𝓵  𝓪𝓶𝓸𝓾𝓻,  𝓫𝓪𝓮
+            </p>
+            <p class="text-sm md:text-base text-gray-500 font-normal italic -mt-2">
+                Même si en ce moment c'est un peu dur des deux côtés
+            </p>
+
+            <div class="py-2 space-y-1">
+                <p>Je pense à toi chaque jour</p>
+                <p class="text-lg md:text-xl font-bold text-gray-800">
+                    𝐓'𝐞𝐬  𝐥𝐚  𝐩𝐫𝐞𝐦𝐢è𝐫𝐞  𝐜𝐡𝐨𝐬𝐞  à  𝐪𝐮𝐢  𝐣𝐞  𝐩𝐞𝐧𝐬𝐞,  𝐪𝐮𝐨𝐢  𝐪𝐮'𝐢𝐥  𝐚𝐫𝐫𝐢𝐯𝐞
+                </p>
+            </div>
+
+            <div class="bg-rose-50/60 rounded-2xl p-4 border border-rose-100/60 my-4 shadow-sm">
+                <p class="text-rose-600 font-medium">T'es mon réconfort quand tout va de travers</p>
+                <p>Avec toi j'oublie tous mes pb</p>
+            </div>
+
+            <div class="space-y-1">
+                <p class="font-medium text-gray-800">Je t'aime vraiment, ça changera jamais</p>
+                <p class="text-sm text-gray-500 italic">Même quand la vie nous joue des mauvais tours</p>
+            </div>
+
+            <div class="pt-2">
+                <p class="font-medium text-gray-800">T'es ma raison de vouloir faire mieux chaque jour</p>
+                <p class="text-rose-500 font-medium">Je te promets pas la lune, juste mon cœur</p>
+            </div>
+
+            <div class="pt-4 border-t border-pink-100/50 max-w-xs mx-auto">
+                <p class="text-xl md:text-2xl font-bold text-rose-600 bg-gradient-to-r from-rose-600 to-pink-500 bg-clip-text text-transparent">
+                    𝓔𝓽  𝓬𝓮  𝓬œ𝓾𝓻,  𝓫𝓪𝓮,  𝐢𝐥  𝐞𝐬𝐭  à  𝐭𝐨𝐢  𝐩𝐨𝐮𝐫  𝐭𝐨𝐮𝐣𝐨𝐮𝐫𝐬  🫶🙃🩷
+                </p>
+            </div>
+
+        </main>
+
+        <footer class="text-center mt-8 pt-6 border-t border-pink-100/60">
+            <p class="text-xs tracking-widest uppercase text-gray-400 mb-1">Avec tout mon amour,</p>
+            <p class="font-love text-3xl text-gray-800 hover:text-rose-600 transition-colors duration-300">
+                Ton Darling Messy
+            </p>
+        </footer>
+
+        <div class="flex justify-center space-x-2 mt-4 text-rose-400/60 text-xs">
+            <span>❤️</span>
+            <span>✨</span>
+            <span>❤️</span>
+        </div>
+
+    </div>
+
+    <script>
+        const audio = document.getElementById('loveAudio');
+        const musicBtn = document.getElementById('musicBtn');
+        const musicIcon = document.getElementById('musicIcon');
+        const musicText = document.getElementById('musicText');
+
+        // Tenter de lancer l'audio automatiquement au chargement
+        window.addEventListener('DOMContentLoaded', () => {
+            audio.play().catch(() => {
+                // Les navigateurs bloquent souvent l'autoplay sans interaction préalable.
+                // On prépare le texte au cas où le premier clic est requis.
+                musicText.innerText = "Lancer la musique";
+                musicIcon.classList.remove('animate-spin');
+            });
+        });
+
+        function toggleMusic() {
+            if (audio.paused) {
+                audio.play();
+                musicText.innerText = "Couper la musique";
+                musicIcon.classList.add('animate-spin');
+            } else {
+                audio.pause();
+                musicText.innerText = "Lancer la musique";
+                musicIcon.classList.remove('animate-spin');
+            }
+        }
+    </script>
+
+</body>
+</html>
